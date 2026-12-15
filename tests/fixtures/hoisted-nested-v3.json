@@ -1,0 +1,14 @@
+{
+  "name": "bear-synthetic-app",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "packages": {
+    "": {"name": "bear-synthetic-app", "version": "1.0.0", "dependencies": {"a": "1.0.0", "b": "1.0.0"}, "devDependencies": {"devtool": "1.0.0"}},
+    "node_modules/a": {"version": "1.0.0", "dependencies": {"shared": "1.0.0", "dup": "1.0.0"}},
+    "node_modules/b": {"version": "1.0.0", "dependencies": {"shared": "1.0.0", "dup": "2.0.0"}},
+    "node_modules/shared": {"version": "1.0.0"},
+    "node_modules/dup": {"version": "1.0.0"},
+    "node_modules/b/node_modules/dup": {"version": "2.0.0"},
+    "node_modules/devtool": {"version": "1.0.0"}
+  }
+}
