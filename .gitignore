@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data generated locally
+datasets/raw/
+datasets/generated/

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "SYNTHETIC_ONLY_NOT_OBSERVED",
+  "mappings": [
+    {
+      "purl": "pkg:npm/bear-synthetic-app@1.0.0",
+      "status": "mapped",
+      "repository": "github.com/example/root",
+      "method": "synthetic_root_association",
+      "source_url": "https://example.invalid/root-source",
+      "retrieved_at_utc": "2026-12-13T01:00:00Z",
+      "source_sha256": "679c2fb7da8153d6b2c04b103b238ea20d8626d9da499d0691d5378ba0b35cf2"
+    },
+    {
+      "purl": "pkg:npm/a@1.0.0",
+      "status": "mapped",
+      "repository": "github.com/example/a",
+      "method": "npm_version_metadata",
+      "source_url": "https://registry.npmjs.org/a/1.0.0",
+      "retrieved_at_utc": "2026-12-13T01:00:00Z",
+      "http_status": 200,
+      "body_path": "raw/a-npm.json",
+      "body_sha256": "ce9b8e0b8677c265969c745add385719daed77c976449c15022d85327b80160e"
+    }
+  ],
+  "scorecards": [
+    {
+      "repository": "github.com/example/root",
+      "http_status": 200,
+      "source_url": "https://api.scorecard.dev/projects/github.com/example/root",
+      "retrieved_at_utc": "2026-12-13T01:00:00Z",
+      "body_path": "raw/root-scorecard.json",
+      "body_sha256": "a50dc6e66e629a04839ff9763e3b98f8003c0408fd81d3a596d49d13a221c94c"
+    },
+    {
+      "repository": "github.com/example/a",
+      "http_status": 200,
+      "source_url": "https://api.scorecard.dev/projects/github.com/example/a",
+      "retrieved_at_utc": "2026-12-13T01:00:00Z",
+      "body_path": "raw/a-scorecard.json",
+      "body_sha256": "f491ab8df93cb5a1940958d1d4fade115b2e5b5872fd29cb74147215ccf2891b"
+    }
+  ],
+  "osv": [
+    {
+      "purl": "pkg:npm/a@1.0.0",
+      "request": {"package": {"purl": "pkg:npm/a@1.0.0"}},
+      "http_status": 200,
+      "source_url": "https://api.osv.dev/v1/query",
+      "retrieved_at_utc": "2026-12-13T01:00:00Z",
+      "body_path": "raw/a-osv.json",
+      "body_sha256": "c66912a76fefb0d247e966016b5900acbf4bcb4fe5036f938f692105c98b9348"
+    }
+  ]
+}
